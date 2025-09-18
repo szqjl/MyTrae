@@ -1,14 +1,73 @@
 # Windows
+# Windows 系统文件
 [Dd]esktop.ini
 Thumbs.db
 $RECYCLE.BIN/
+*.log
+*.bak
 
-# macOS
+# macOS 系统文件
 .DS_Store
 .fseventsd
 .Spotlight-V100
 .TemporaryItems
 .Trashes
 
-# Node.js
+# Node.js 依赖
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 微信小程序相关
+.project
+.project.lock.json
+*.swp
+*.swo
+*.swn
+*.swo
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+build/
+dist/
+
+# IDE 配置文件
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 环境变量文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 日志文件
+logs
+*.log
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+
+# 打包文件
+*.tar.gz
+*.zip
+*.rar
+
+# OS 生成的文件
+Thumbs.db
+.DS_Store
+
+# 其他
+*.pem
